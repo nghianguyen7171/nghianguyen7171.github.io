@@ -23,6 +23,20 @@ export type Publication = {
 export const publications: Publication[] = [
   {
     title:
+      'AI-Driven Early Warning Systems in Emergency Care: Implementing a Multi-Gradient Network for Real-Time Clinical Deterioration Prediction',
+    authors:
+      'Trong-Nghia Nguyen, Soo-Hyung Kim, Bo-Gun Kho, Van-Thien Luong, Hong-Hai Nguyen, Van-Thong Huynh',
+    venue: 'Journal of Medical Systems',
+    year: 2026,
+    type: 'journal',
+    url: 'https://link.springer.com/article/10.1007/s10916-026-02498-8',
+    doi: '10.1007/s10916-026-02498-8',
+    indexing: 'SCIE',
+    if: 8.8,
+    quartile: 'Q1',
+  },
+  {
+    title:
       'MaRENet: Masked attention and Recurrent Encoding for transaction-level credit card fraud detection',
     authors:
       'Duc-Anh Nguyen, Kim-Ngan Thi Nguyen, Trong-Nghia Nguyen, Vu-Duc Ngo, Huan Vu, Tien-Cuong Nguyen, Mai Xuan Trang, Thien Van Luong',

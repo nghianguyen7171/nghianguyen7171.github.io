@@ -82,6 +82,7 @@ Ignored locally (not in git): `node_modules/`, `dist/`, `.astro/`
 - Fields: `type` (`journal` \| `conference`), optional `indexing`, `if`, `jcr`, `quartile`, `selected`
 - UI: All / Journals / Conferences filter; badges for type + SCIE / IF / JCR % / Q
 - Indexed journal metrics currently set (editable; verify against preferred JCR year if needed):
+  - Journal of Medical Systems — SCIE · IF 8.8 · Q1
   - Cluster Computing — SCIE · IF 5.5 · Q1
   - Healthcare (MDPI) — SCIE · IF 3.4 · Q1
   - BSPC — SCIE · IF 5.7 · JCR 25% · Q2
@@ -116,13 +117,17 @@ Removed non-build leftovers: `archive/`, `CV_Nghia_ACD/` (LaTeX source; site use
 - `a2e98ba` — Rebuild personal site with Astro, replacing al-folio/Jekyll
 
 ## Status
-**Last Updated**: November 18, 2026, 17:48 (UTC+7)  
+**Last Updated**: December 2, 2026, 14:45 (UTC+7)  
 **AI Readiness**: 100%  
-**Status**: Astro site current — author name bolded on publications; Labs; type tags
+**Status**: Astro site current — Journal of Medical Systems 2026 paper added; author name bolded on publications; Labs; type tags
 
 **Next session**: Confirm Pages → GitHub Actions if live site still shows old theme; verify/correct journal IF–Q values if needed; update ResearchGate URL if needed; add papers via `publications.ts`.
 
 ## Change Log
+### 2026-12-02 — Add Journal of Medical Systems 2026 journal paper
+- AI-Driven Early Warning Systems in Emergency Care…: Journal of Medical Systems (online 2 Dec 2026); DOI 10.1007/s10916-026-02498-8; SCIE · IF 8.8 · Q1
+- Link: https://link.springer.com/article/10.1007/s10916-026-02498-8
+
 ### 2026-11-18 — Bold author name on publications
 - Publications page bolds `Trong-Nghia Nguyen` (and `Trong Nghia Nguyen`) in every author list
 
