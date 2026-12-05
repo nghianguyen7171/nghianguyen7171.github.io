@@ -1,5 +1,7 @@
 export type PubType = 'journal' | 'conference';
 export type Quartile = 'Q1' | 'Q2' | 'Q3' | 'Q4';
+/** Research Interest tags shared with the About page */
+export type ResearchTopic = 'Health' | 'Bio' | 'Time' | 'Vision' | 'Apps';
 
 export type Publication = {
   title: string;
@@ -18,6 +20,8 @@ export type Publication = {
   jcr?: string;
   /** JCR best quartile */
   quartile?: Quartile;
+  /** 1–3 Research Interest tags */
+  topics: ResearchTopic[];
 };
 
 export const publications: Publication[] = [
@@ -34,6 +38,7 @@ export const publications: Publication[] = [
     indexing: 'SCIE',
     if: 8.8,
     quartile: 'Q1',
+    topics: ['Health', 'Time'],
   },
   {
     title:
@@ -48,6 +53,7 @@ export const publications: Publication[] = [
     indexing: 'SCIE',
     if: 5.5,
     quartile: 'Q1',
+    topics: ['Apps', 'Time'],
   },
   {
     title:
@@ -62,6 +68,7 @@ export const publications: Publication[] = [
     indexing: 'SCIE',
     if: 3.4,
     quartile: 'Q1',
+    topics: ['Health'],
   },
   {
     title:
@@ -76,6 +83,7 @@ export const publications: Publication[] = [
     if: 5.7,
     jcr: '25%',
     quartile: 'Q2',
+    topics: ['Bio'],
   },
   {
     title:
@@ -89,6 +97,7 @@ export const publications: Publication[] = [
     url: 'https://link.springer.com/chapter/10.1007/978-981-95-4963-4_10',
     doi: '10.1007/978-981-95-4963-4_10',
     selected: true,
+    topics: ['Health', 'Time'],
   },
   {
     title:
@@ -100,6 +109,7 @@ export const publications: Publication[] = [
     type: 'conference',
     url: 'https://ieeexplore.ieee.org/document/11712100',
     doi: '10.1109/ACIIW71585.2026.11712100',
+    topics: ['Bio', 'Health'],
   },
   {
     title:
@@ -112,6 +122,7 @@ export const publications: Publication[] = [
     type: 'conference',
     url: 'https://ieeexplore.ieee.org/document/11685822',
     doi: '10.1109/MAPR72750.2026.11685822',
+    topics: ['Apps'],
   },
   {
     title: 'Temporal Variational Autoencoder Model for In-hospital Clinical Emergency Prediction',
@@ -126,6 +137,7 @@ export const publications: Publication[] = [
     if: 5.7,
     jcr: '25%',
     quartile: 'Q2',
+    topics: ['Health', 'Time'],
   },
   {
     title:
@@ -140,6 +152,7 @@ export const publications: Publication[] = [
     indexing: 'SCIE',
     if: 2.9,
     quartile: 'Q2',
+    topics: ['Vision', 'Bio', 'Health'],
   },
   {
     title:
@@ -154,6 +167,7 @@ export const publications: Publication[] = [
     indexing: 'SCIE',
     if: 3.6,
     quartile: 'Q2',
+    topics: ['Health', 'Time'],
   },
   {
     title:
@@ -168,6 +182,7 @@ export const publications: Publication[] = [
     indexing: 'SCIE',
     if: 6.1,
     quartile: 'Q1',
+    topics: ['Health', 'Time'],
   },
   {
     title:
@@ -178,6 +193,7 @@ export const publications: Publication[] = [
     year: 2024,
     type: 'conference',
     url: 'https://www.manuscriptlink.com/society/kips/conference/ack2024/programBook/presentation/pdf/oral/KIPS_C2024B0140',
+    topics: ['Bio'],
   },
   {
     title: 'Ensemble spatial and temporal vision transformer for action units detection',
@@ -187,6 +203,7 @@ export const publications: Publication[] = [
     year: 2023,
     type: 'conference',
     url: 'https://ieeexplore.ieee.org/document/10208411',
+    topics: ['Vision', 'Time'],
   },
   {
     title: 'A TabNet-Based System for Water Quality Prediction in Aquaculture',
@@ -197,6 +214,7 @@ export const publications: Publication[] = [
     type: 'journal',
     url: 'https://scholar.kyobobook.co.kr/article/detail/4010028853746',
     doi: '10.30693/SMJ.2022.11.2.39',
+    topics: ['Apps', 'Time'],
   },
   {
     title:
@@ -206,6 +224,7 @@ export const publications: Publication[] = [
       '10th International Conference on Big Data Applications and Services (BIGDAS 2022), pp. 81–88',
     year: 2022,
     type: 'conference',
+    topics: ['Health', 'Time'],
   },
   {
     title: 'Stress analysis based on feature-level late fusion',
@@ -214,6 +233,7 @@ export const publications: Publication[] = [
     year: 2022,
     type: 'conference',
     url: 'https://manuscriptlink-society-file.s3-ap-northeast-1.amazonaws.com/kism/conference/sma2022fall/abs/0023F.pdf',
+    topics: ['Bio', 'Health'],
   },
   {
     title: 'Deep Interpretable Learning for a Rapid Response System',
@@ -224,6 +244,7 @@ export const publications: Publication[] = [
     year: 2021,
     type: 'conference',
     url: 'https://koreascience.or.kr/article/CFKO202133648994961.page',
+    topics: ['Health', 'Time'],
   },
   {
     title:
@@ -235,6 +256,7 @@ export const publications: Publication[] = [
     year: 2020,
     type: 'conference',
     url: 'https://ieeexplore.ieee.org/document/9237782',
+    topics: ['Vision'],
   },
 ];
 

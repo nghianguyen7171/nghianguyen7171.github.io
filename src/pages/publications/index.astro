@@ -48,6 +48,9 @@ function highlightAuthor(authors: string) {
                 {pub.jcr && <span class="tag tag-jcr">JCR {pub.jcr}</span>}
                 {pub.quartile && <span class="tag tag-q">{pub.quartile}</span>}
                 {pub.selected && <span class="tag tag-selected">Selected</span>}
+                {pub.topics.map((topic) => (
+                  <span class:list={['tag', `tag-interest-${topic.toLowerCase()}`]}>{topic}</span>
+                ))}
               </div>
               {pub.url ? (
                 <a class="pub-title" href={pub.url} target="_blank" rel="noopener noreferrer">
