@@ -30,13 +30,13 @@ export const site = {
         'Machine learning for clinical risk prediction, early warning systems, patient monitoring, and intelligent clinical decision support.',
     },
     {
-      tag: 'Biomedical',
+      tag: 'Bio',
       title: 'Biomedical Signal Processing & Medical AI',
       description:
         'Deep learning for EEG, ECG, and physiological signal analysis, denoising, feature extraction, and multimodal biomedical data modeling.',
     },
     {
-      tag: 'Time-Series',
+      tag: 'Time',
       title: 'Time-Series Analysis & Predictive Modeling',
       description:
         'Temporal representation learning, multivariate time-series forecasting, anomaly detection, and predictive analytics.',
@@ -48,7 +48,7 @@ export const site = {
         'Deep learning for visual recognition, person re-identification, feature representation, and multimodal visual information fusion.',
     },
     {
-      tag: 'Applied AI',
+      tag: 'Apps',
       title: 'AI for Smart Aquaculture, Computational Economics & Bioinformatics',
       description:
         'AI-driven water quality prediction and aquaculture monitoring, financial data analysis and fraud detection, and machine learning for molecular and protein structure data.',

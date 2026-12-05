@@ -33,13 +33,11 @@ import { site } from '../data/site';
     {
       site.interests.map((item) => (
         <li class="interest-item">
-          <span class:list={['interest-tag', `interest-tag-${item.tag.toLowerCase().replace(/\s+/g, '-')}`]}>
-            {item.tag}
-          </span>
-          <div class="interest-body">
-            <p class="interest-title">{item.title}</p>
-            <p class="interest-desc">{item.description}</p>
+          <div class="interest-labels">
+            <span class:list={['tag', `tag-interest-${item.tag.toLowerCase()}`]}>{item.tag}</span>
           </div>
+          <p class="interest-title">{item.title}</p>
+          <p class="interest-desc">{item.description}</p>
         </li>
       ))
     }

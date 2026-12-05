@@ -210,10 +210,6 @@ p {
 }
 
 .interest-item {
-  display: grid;
-  grid-template-columns: auto 1fr;
-  gap: 0.85rem;
-  align-items: start;
   padding: 0.85rem 0;
   border-bottom: 1px solid var(--rule);
 }
@@ -222,38 +218,36 @@ p {
   border-top: 1px solid var(--rule);
 }
 
-.interest-tag {
-  display: inline-block;
-  min-width: 5.6rem;
-  text-align: center;
-  padding: 0.22rem 0.5rem;
-  border-radius: 3px;
-  font-size: 0.68rem;
-  font-weight: 700;
-  letter-spacing: 0.04em;
-  text-transform: uppercase;
-  color: #fff;
-  line-height: 1.35;
+.interest-labels {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.35rem;
+  margin-bottom: 0.4rem;
 }
 
-.interest-tag-health {
-  background: #c1121f;
+.tag-interest-health {
+  color: #b91c1c;
+  background: rgba(185, 28, 28, 0.1);
 }
 
-.interest-tag-biomedical {
-  background: #0b3d91;
+.tag-interest-bio {
+  color: #0284c7;
+  background: rgba(2, 132, 199, 0.1);
 }
 
-.interest-tag-time-series {
-  background: #0f766e;
+.tag-interest-time {
+  color: #059669;
+  background: rgba(5, 150, 105, 0.1);
 }
 
-.interest-tag-vision {
-  background: #7c3aed;
+.tag-interest-vision {
+  color: #4f46e5;
+  background: rgba(79, 70, 229, 0.1);
 }
 
-.interest-tag-applied-ai {
-  background: #b45309;
+.tag-interest-apps {
+  color: #c2410c;
+  background: rgba(194, 65, 12, 0.1);
 }
 
 .interest-title {

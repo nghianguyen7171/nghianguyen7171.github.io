@@ -117,13 +117,18 @@ Removed non-build leftovers: `archive/`, `CV_Nghia_ACD/` (LaTeX source; site use
 - `a2e98ba` — Rebuild personal site with Astro, replacing al-folio/Jekyll
 
 ## Status
-**Last Updated**: December 5, 2026, 17:58 (UTC+7)  
+**Last Updated**: December 5, 2026, 18:06 (UTC+7)  
 **AI Readiness**: 100%  
-**Status**: Research Interests redesigned with colored tags + descriptions. Professor-style CV PDF still local with NAFOSTED/VinIF placeholders — do not push CV until grant details are filled. Astro build passes.
+**Status**: Research Interests tags restyled like SCIE/IF/Q (soft tinted badges); short tags Health/Bio/Time/Vision/Apps with topic colors. CV placeholders still local — do not push CV until grants filled. Astro build passes.
 
 **Next session**: Fill NAFOSTED/VinIF grant details in CV then push; verify journal IF–Q values if needed; update ResearchGate URL if needed; add papers via `publications.ts`.
 
 ## Change Log
+### 2026-12-05 — Interest tags match publication badge style
+- Short tags: Health, Bio, Time, Vision, Apps
+- Soft tinted badge style like SCIE/IF/Q (colored text + light background)
+- Topic colors: Health crimson, Bio sky, Time emerald, Vision indigo, Apps orange
+
 ### 2026-12-05 — Redesign Research Interests
 - Replaced plain bullet list with five tagged topics + short descriptions on About
 - Tags/colors: Health (red), Biomedical (dark blue), Time-Series (teal), Vision (violet), Applied AI (amber)
