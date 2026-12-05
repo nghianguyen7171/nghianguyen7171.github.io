@@ -20,7 +20,7 @@ export const site = {
   },
   bio: [
     'He received the B.S. degree from the Department of Information Technology, Hue University of Sciences, Vietnam, in 2018, and the M.S. degree in Computer Science from MICA, Hanoi University of Science and Technology, Vietnam, in 2021. He earned his Ph.D. in Artificial Intelligence Convergence at Chonnam National University, South Korea, in 2025.',
-    'His research focuses on pattern recognition, medical image and signal processing, time-series analysis, natural language processing, and large language models (LLMs). He develops deep learning methods for emergency care medicine to improve real-time clinical decision-making, bridging AI research and practical healthcare applications.',
+    'His research focuses on artificial intelligence, machine learning, and deep learning, with a particular interest in AI for healthcare and clinical decision support. He works on developing data-driven methods for clinical risk prediction, patient monitoring, and the analysis of electronic health records and biomedical signals, including EEG and ECG. His broader research interests include time-series analysis and predictive modeling, computer vision and pattern recognition, as well as interdisciplinary AI applications in smart aquaculture, computational economics, and bioinformatics. Through these research directions, he aims to develop effective and practical AI methods for addressing real-world challenges across healthcare and other scientific and industrial domains.',
   ],
   interests: [
     {

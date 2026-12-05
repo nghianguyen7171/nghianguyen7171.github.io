@@ -117,13 +117,16 @@ Removed non-build leftovers: `archive/`, `CV_Nghia_ACD/` (LaTeX source; site use
 - `a2e98ba` — Rebuild personal site with Astro, replacing al-folio/Jekyll
 
 ## Status
-**Last Updated**: December 5, 2026, 18:14 (UTC+7)  
+**Last Updated**: December 5, 2026, 18:19 (UTC+7)  
 **AI Readiness**: 100%  
-**Status**: Publications carry 1–3 Research Interest tags (Health/Bio/Time/Vision/Apps) shown with soft badges. CV placeholders still local. Astro build passes.
+**Status**: About bio updated to new research-focus text. Publications tagged; interest badges live. CV placeholders still local. Astro build passes.
 
 **Next session**: Fill NAFOSTED/VinIF grant details in CV then push; verify journal IF–Q values if needed; update ResearchGate URL if needed; add papers via `publications.ts`.
 
 ## Change Log
+### 2026-12-05 — Update About bio text
+- Second About paragraph rewritten to emphasize AI/ML/DL, healthcare CDS, EHR/EEG/ECG, time-series, vision, and interdisciplinary Apps domains
+
 ### 2026-12-05 — Assign research topic tags to publications
 - Each paper has 1–3 topics from Health / Bio / Time / Vision / Apps
 - Tags rendered on Publications page with same soft interest badge colors
