@@ -117,13 +117,17 @@ Removed non-build leftovers: `archive/`, `CV_Nghia_ACD/` (LaTeX source; site use
 - `a2e98ba` — Rebuild personal site with Astro, replacing al-folio/Jekyll
 
 ## Status
-**Last Updated**: December 5, 2026, 18:19 (UTC+7)  
+**Last Updated**: December 5, 2026, 18:30 (UTC+7)  
 **AI Readiness**: 100%  
-**Status**: About bio updated to new research-focus text. Publications tagged; interest badges live. CV placeholders still local. Astro build passes.
+**Status**: About justified/pretty text; Research Interests two-column tag+body alignment. Publications tagged. CV placeholders still local.
 
 **Next session**: Fill NAFOSTED/VinIF grant details in CV then push; verify journal IF–Q values if needed; update ResearchGate URL if needed; add papers via `publications.ts`.
 
 ## Change Log
+### 2026-12-05 — Align About and Research Interests layout
+- About paragraphs: justify + pretty wrapping; consistent spacing
+- Research Interests: fixed-width tag column beside title/description; stacks cleanly on mobile
+
 ### 2026-12-05 — Update About bio text
 - Second About paragraph rewritten to emphasize AI/ML/DL, healthcare CDS, EHR/EEG/ECG, time-series, vision, and interdisciplinary Apps domains
 

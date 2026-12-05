@@ -201,6 +201,18 @@ p {
   color: var(--accent);
 }
 
+.about-text {
+  display: grid;
+  gap: 0.85rem;
+}
+
+.about-text p {
+  margin: 0;
+  text-align: justify;
+  text-wrap: pretty;
+  hyphens: auto;
+}
+
 .interest-list {
   list-style: none;
   margin: 0;
@@ -210,7 +222,11 @@ p {
 }
 
 .interest-item {
-  padding: 0.85rem 0;
+  display: grid;
+  grid-template-columns: 4.6rem minmax(0, 1fr);
+  column-gap: 0.9rem;
+  align-items: start;
+  padding: 0.9rem 0;
   border-bottom: 1px solid var(--rule);
 }
 
@@ -218,11 +234,10 @@ p {
   border-top: 1px solid var(--rule);
 }
 
-.interest-labels {
-  display: flex;
-  flex-wrap: wrap;
-  gap: 0.35rem;
-  margin-bottom: 0.4rem;
+.interest-tag {
+  width: 4.6rem;
+  text-align: center;
+  margin-top: 0.15rem;
 }
 
 .tag-interest-health {
@@ -250,6 +265,10 @@ p {
   background: rgba(194, 65, 12, 0.1);
 }
 
+.interest-body {
+  min-width: 0;
+}
+
 .interest-title {
   margin: 0;
   font-weight: 700;
@@ -258,9 +277,29 @@ p {
 }
 
 .interest-desc {
-  margin: 0.28rem 0 0;
+  margin: 0.3rem 0 0;
   color: var(--ink-muted);
   font-size: 0.95rem;
+  line-height: 1.55;
+  text-wrap: pretty;
+}
+
+@media (max-width: 520px) {
+  .interest-item {
+    grid-template-columns: 1fr;
+    row-gap: 0.4rem;
+  }
+
+  .interest-tag {
+    margin-top: 0;
+    width: auto;
+    justify-self: start;
+  }
+
+  .about-text p {
+    text-align: left;
+    hyphens: manual;
+  }
 }
 
 .pub-filters {
