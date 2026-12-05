@@ -23,10 +23,36 @@ export const site = {
     'His research focuses on pattern recognition, medical image and signal processing, time-series analysis, natural language processing, and large language models (LLMs). He develops deep learning methods for emergency care medicine to improve real-time clinical decision-making, bridging AI research and practical healthcare applications.',
   ],
   interests: [
-    'Machine learning, deep learning, and AI for healthcare and economics',
-    'Computer vision and medical imaging',
-    'Time-series analysis and biomedical signal processing',
-    'AI applications in bioinformatics',
+    {
+      tag: 'Health',
+      title: 'AI for Healthcare & Clinical Decision Support',
+      description:
+        'Machine learning for clinical risk prediction, early warning systems, patient monitoring, and intelligent clinical decision support.',
+    },
+    {
+      tag: 'Biomedical',
+      title: 'Biomedical Signal Processing & Medical AI',
+      description:
+        'Deep learning for EEG, ECG, and physiological signal analysis, denoising, feature extraction, and multimodal biomedical data modeling.',
+    },
+    {
+      tag: 'Time-Series',
+      title: 'Time-Series Analysis & Predictive Modeling',
+      description:
+        'Temporal representation learning, multivariate time-series forecasting, anomaly detection, and predictive analytics.',
+    },
+    {
+      tag: 'Vision',
+      title: 'Computer Vision & Pattern Recognition',
+      description:
+        'Deep learning for visual recognition, person re-identification, feature representation, and multimodal visual information fusion.',
+    },
+    {
+      tag: 'Applied AI',
+      title: 'AI for Smart Aquaculture, Computational Economics & Bioinformatics',
+      description:
+        'AI-driven water quality prediction and aquaculture monitoring, financial data analysis and fraud detection, and machine learning for molecular and protein structure data.',
+    },
   ],
   education: [
     {

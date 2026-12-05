@@ -29,8 +29,20 @@ import { site } from '../data/site';
   {site.bio.map((paragraph) => <p>{paragraph}</p>)}
 
   <h2>Research Interests</h2>
-  <ul class="list-plain">
-    {site.interests.map((item) => <li>{item}</li>)}
+  <ul class="interest-list">
+    {
+      site.interests.map((item) => (
+        <li class="interest-item">
+          <span class:list={['interest-tag', `interest-tag-${item.tag.toLowerCase().replace(/\s+/g, '-')}`]}>
+            {item.tag}
+          </span>
+          <div class="interest-body">
+            <p class="interest-title">{item.title}</p>
+            <p class="interest-desc">{item.description}</p>
+          </div>
+        </li>
+      ))
+    }
   </ul>
 
   <h2>Labs</h2>

@@ -117,13 +117,44 @@ Removed non-build leftovers: `archive/`, `CV_Nghia_ACD/` (LaTeX source; site use
 - `a2e98ba` — Rebuild personal site with Astro, replacing al-folio/Jekyll
 
 ## Status
-**Last Updated**: December 2, 2026, 14:45 (UTC+7)  
+**Last Updated**: December 5, 2026, 17:58 (UTC+7)  
 **AI Readiness**: 100%  
-**Status**: Astro site current — Journal of Medical Systems 2026 paper added; author name bolded on publications; Labs; type tags
+**Status**: Research Interests redesigned with colored tags + descriptions. Professor-style CV PDF still local with NAFOSTED/VinIF placeholders — do not push CV until grant details are filled. Astro build passes.
 
-**Next session**: Confirm Pages → GitHub Actions if live site still shows old theme; verify/correct journal IF–Q values if needed; update ResearchGate URL if needed; add papers via `publications.ts`.
+**Next session**: Fill NAFOSTED/VinIF grant details in CV then push; verify journal IF–Q values if needed; update ResearchGate URL if needed; add papers via `publications.ts`.
 
 ## Change Log
+### 2026-12-05 — Redesign Research Interests
+- Replaced plain bullet list with five tagged topics + short descriptions on About
+- Tags/colors: Health (red), Biomedical (dark blue), Time-Series (teal), Vision (violet), Applied AI (amber)
+- Data shape in `site.interests`: `{ tag, title, description }`
+
+### 2026-12-02 — Patent's Korean funders added as Grants (Project Member); P.1 updated to granted
+- User confirmed role = Member for the 2 Korean projects behind patent P.1; added both to Grants section of `cv/CV_Nghia_2026.tex` as **Project Member, 2022** (NRF 2019M3E5D1A02067961 / Chonnam; IITP 2021-0-02068-002 / Korea Univ. consortium), Output: Patent [P.1]
+- Grants section compacted to one-paragraph entries to keep CV at 2 pp.; P.1 updated: KR102908194B1 granted 5 Jan 2026 + "Supported by MSIT/NRF & MSIT/IITP" line, Google Patents link
+- Recompiled (0 errors, 2 pp.), replaced `public/cv/CV_Nghia_2026.pdf`, `npm run build` passes. NAFOSTED/VinIF entries remain placeholders — still do not push until filled
+
+### 2026-12-02 — Patent P.1 funder info checked (KR20240104996A)
+- Google Patents web text omits funding; original PDF (patentimages.storage.googleapis.com/.../KR20240104996A.pdf, p.2) lists 2 Korean national R&D funders: (1) MSIT via NRF Korea, grant 2019M3E5D1A02067961 / 과제고유번호 1711169058, project "Digital Twin Platform for Cancer Precision Medicine", Chonnam National University, 2022, contribution 1/2; (2) MSIT via IITP, grant 2021-0-02068-002 / 1711152863, project "AI Innovation Hub R&D", Korea University IACF, 2022, contribution 1/2
+- Patent also granted 2026-01-05 as KR102908194B1 (CV still says "Application" — update pending user approval)
+
+### 2026-12-02 — New Professor-style CV replaces old PDF
+- User decisions: Short 2–3 pp., English, Grants as placeholders, no Google Scholar metrics
+- Built `cv/CV_Nghia_2026.tex` (kept old template style/Palatino; `tgpagella` replaces missing `cfr-lm` locally) + ORCID/IEEE icons in `cv/`; compiled with pdflatex (2 pp., no errors/overfull)
+- New structure: Header (Ph.D., NEU, ORCID/Scholar/LinkedIn/GitHub) → Research Interests → Education → Academic Appointments (+ 4 lab affiliations) → **Grants (NAFOSTED/VinIF placeholders)** → Publications (9 journals [J.1–J.9] + 9 conferences [C.1–C.9] synced from `publications.ts`, SCIE/Q tags, own name bolded, + 1 Korean patent) → Teaching (5 courses from `lectures.ts`) → Academic Service (reviewer) → Honors → Technical Expertise & References
+- Removed from old CV: Professional Summary, intern/master-student entries, PHP/HTML skills, IELTS 5.5, outdated Submitted items (JMS & Band2CleanFormer now published)
+- Replaced `public/cv/CV_Nghia_2026.pdf` (same filename; `site.cvPdf` unchanged); `npm run build` passes, PDF copied to `dist/cv/`
+- Not committed/pushed; untracked `CV_Nghia_ACD.zip` (old source archive provided this session) left in repo root — decide whether to keep/remove
+
+### 2026-12-02 — Session: CV redesign focus (Professor style)
+- Read current CV `public/cv/CV_Nghia_2026.pdf` (2 pp.) and cross-checked against `src/data/publications.ts`, `src/data/site.ts`, `src/data/lectures.ts`
+- Found CV outdated vs website: S.1 now published (J. Medical Systems 2026), S.3 Band2CleanFormer now BSPC 2026, missing MaRENet/Healthcare/ACIIW 2026/SMILESGNN papers; no Grants/Projects section despite PI/key-member roles in NAFOSTED & VinIF projects (per user)
+- Proposed Professor-style restructure (see chat); awaiting user decisions on length/language/metrics and grant details before building replacement PDF
+
+### 2026-12-02 — Session: read backup-context and summarized project
+- Read `backup-context.md` at session start per user rules; summarized project overview, stack, site map, content sources, and status for the user
+- No source code or content files modified in this session (only this context log updated)
+
 ### 2026-12-02 — Add Journal of Medical Systems 2026 journal paper
 - AI-Driven Early Warning Systems in Emergency Care…: Journal of Medical Systems (online 2 Dec 2026); DOI 10.1007/s10916-026-02498-8; SCIE · IF 8.8 · Q1
 - Link: https://link.springer.com/article/10.1007/s10916-026-02498-8
