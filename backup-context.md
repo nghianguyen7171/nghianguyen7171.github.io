@@ -117,13 +117,17 @@ Removed non-build leftovers: `archive/`, `CV_Nghia_ACD/` (LaTeX source; site use
 - `a2e98ba` — Rebuild personal site with Astro, replacing al-folio/Jekyll
 
 ## Status
-**Last Updated**: December 5, 2026, 19:04 (UTC+7)  
+**Last Updated**: December 5, 2026, 19:05 (UTC+7)  
 **AI Readiness**: 100%  
-**Status**: CV complete for current session — grants filled + Reference Prof. Soo-Hyung Kim (Ph.D. advisor, shkim@jnu.ac.kr, SciProfiles). 2 pp., build passes. Ready to commit/push when user asks.
+**Status**: CV Professor-style short version committed and pushed to `master` (`a7fbdab`). Live PDF: `/cv/CV_Nghia_2026.pdf`. Untracked leftover: `CV_Nghia_ACD.zip` (old archive; not committed).
 
-**Next session**: Commit/push CV + site changes if requested; verify journal IF–Q values if needed; update ResearchGate URL if needed; add papers via `publications.ts`.
+**Next session**: Delete or ignore `CV_Nghia_ACD.zip` if desired; verify GitHub Pages deploy of new CV; verify journal IF–Q values if needed; update ResearchGate URL if needed; add papers via `publications.ts`.
 
 ## Change Log
+### 2026-12-05 — Commit and push new CV
+- Commit `a7fbdab` on `master`: Professor-style CV PDF + LaTeX source in `cv/` + backup-context; pushed to `origin/master`
+- Left untracked: `CV_Nghia_ACD.zip` (old Overleaf/export archive)
+
 ### 2026-12-05 — Add CV reference: Prof. Dr. Soo-Hyung Kim
 - SciProfiles page blocked (429/403); verified from official JNU faculty pages: Professor, Pattern Recognition Lab, Dept. of AI Convergence, Chonnam National University; email shkim@jnu.ac.kr; tel +82-62-530-3430
 - CV References: Prof. Dr. Soo-Hyung Kim as Ph.D. advisor + SciProfiles link https://sciprofiles.com/profile/1204292; kept 2 pp.; replaced `public/cv/CV_Nghia_2026.pdf`
