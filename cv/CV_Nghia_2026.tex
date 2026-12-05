@@ -1,0 +1,219 @@
+% Curriculum Vitae -- Trong-Nghia Nguyen (Professor-style, short version: 3 pages)
+% Based on Academic CV Template by Dubasi Pavan Kumar (CC BY 4.0)
+% Source of truth for publications/teaching: src/data/publications.ts, src/data/lectures.ts
+% Build: pdflatex CV_Nghia_2026.tex  ->  copy PDF to public/cv/CV_Nghia_2026.pdf
+\documentclass[a4paper,10pt]{article}
+
+\usepackage{latexsym}
+\usepackage{xcolor}
+\usepackage{float}
+\usepackage{ragged2e}
+\usepackage[empty]{fullpage}
+\usepackage{tabularx}
+\usepackage{titlesec}
+\usepackage{geometry}
+\usepackage{marvosym}
+\usepackage{verbatim}
+\usepackage{enumitem}
+\usepackage{fancyhdr}
+\usepackage{multicol}
+\usepackage{graphicx}
+\usepackage{tgpagella} % TeX Gyre Pagella (Palatino clone); replaces cfr-lm for local TeX Live Basic
+\usepackage[T1]{fontenc}
+\usepackage{fontawesome5}
+
+\definecolor{darkblue}{RGB}{0,0,139}
+
+\setlength{\multicolsep}{0pt}
+\pagestyle{fancy}
+\fancyhf{}
+\fancyfoot[C]{\footnotesize Trong-Nghia Nguyen --- Curriculum Vitae \quad|\quad Page \thepage}
+\renewcommand{\headrulewidth}{0pt}
+\renewcommand{\footrulewidth}{0pt}
+\geometry{left=1.4cm, top=0.9cm, right=1.3cm, bottom=1.1cm}
+\setlength{\footskip}{14pt}
+
+\usepackage[hidelinks]{hyperref}
+\hypersetup{colorlinks=true, linkcolor=darkblue, filecolor=darkblue, urlcolor=darkblue}
+
+\urlstyle{same}
+\raggedright
+\setlength{\tabcolsep}{0in}
+
+\titleformat{\section}{\scshape\raggedright\large}{}{0em}{}[\color{black}\titlerule]
+\titlespacing*{\section}{0pt}{6pt}{3pt}
+
+\newcommand{\resumeItem}[2]{\item{\textbf{#1}{\hspace{0.5mm}#2 \vspace{-0.5mm}}}}
+\newcommand{\resumeSubheading}[4]{
+\vspace{0.5mm}\item
+    \begin{tabular*}{0.98\textwidth}[t]{l@{\extracolsep{\fill}}r}
+        \textbf{#1} & \textit{\footnotesize{#4}} \\
+        \textit{\footnotesize{#3}} & \footnotesize{#2}\\
+    \end{tabular*}
+    \vspace{-2.4mm}}
+\newcommand{\resumeProject}[4]{
+\vspace{0.5mm}\item
+    \begin{tabular*}{0.98\textwidth}[t]{l@{\extracolsep{\fill}}r}
+        \textbf{#1} & \textit{\footnotesize{#3}} \\
+        \footnotesize{\textit{#2}} & \footnotesize{#4}
+    \end{tabular*}
+    \vspace{-2.4mm}}
+\newcommand{\resumeSubHeadingListStart}{\begin{itemize}[leftmargin=*,labelsep=1mm]}
+\newcommand{\resumeItemListStart}{\begin{itemize}[leftmargin=*,labelsep=1mm,itemsep=0.4mm]}
+\newcommand{\resumeSubHeadingListEnd}{\end{itemize}\vspace{1mm}}
+\newcommand{\resumeItemListEnd}{\end{itemize}\vspace{-2mm}}
+\newcommand{\socialicon}[1]{\raisebox{-0.05em}{\resizebox{!}{1em}{#1}}}
+\newcommand{\ieeeicon}[1]{\raisebox{-0.3em}{\resizebox{!}{1.3em}{#1}}}
+\newcommand{\headerfontiii}{\fontfamily{qpl}\selectfont} % Palatino (TeX Gyre Pagella)
+
+% Own name in author lists
+\newcommand{\me}{\textbf{Trong-Nghia Nguyen}}
+
+\begin{document}
+\headerfontiii
+
+% ===================== HEADER =====================
+\begin{center}
+    {\Huge\textbf{TRONG-NGHIA NGUYEN, Ph.D.}}
+\end{center}
+\vspace{-5mm}
+\begin{center}
+    \small{Lecturer, Faculty of Data Science and Artificial Intelligence, College of Technology, National Economics University}\\
+    \small{Business AI Lab \quad|\quad 207 Giai Phong Street, Bach Mai Ward, Hanoi, Vietnam}
+\end{center}
+\vspace{-4mm}
+\begin{center}
+    \small{
+    \href{mailto:nghiant@neu.edu.vn}{nghiant@neu.edu.vn} |
+    \href{https://nghianguyen7171.github.io/}{nghianguyen7171.github.io} |
+    \ieeeicon{\includegraphics[height=1.3em]{ORCID_iD.png}} \href{https://orcid.org/0000-0003-1888-0117}{0000-0003-1888-0117} |
+    \socialicon{\faGraduationCap} \href{https://scholar.google.com/citations?user=kl6Sz_wAAAAJ}{Google Scholar} |
+    \socialicon{\faLinkedin} \href{https://www.linkedin.com/in/trong-nghia-nguyen-6a7824173/}{LinkedIn} |
+    \socialicon{\faGithub} \href{https://github.com/nghianguyen7171}{GitHub}
+    }
+\end{center}
+\vspace{-3mm}
+\begin{center}
+    \footnotesize{\textit{Last updated: December 2026}}
+\end{center}
+\vspace{-4mm}
+
+% ===================== RESEARCH INTERESTS =====================
+\section{\textbf{Research Interests}}
+\small{
+Pattern recognition and trustworthy deep learning for healthcare: early prediction of clinical deterioration in emergency and intensive care, physiological time-series and biomedical signal processing, multimodal learning, explainable and federated AI; extensions to business AI and bioinformatics.
+}
+\vspace{-1mm}
+
+% ===================== EDUCATION =====================
+\section{\textbf{Education}}
+\resumeSubHeadingListStart
+\resumeSubheading{Chonnam National University}{Gwangju, South Korea}{Ph.D. in Artificial Intelligence Convergence, Department of Artificial Intelligence Convergence}{2021 -- 2025}
+\resumeSubheading{Hanoi University of Science and Technology}{Hanoi, Vietnam}{M.S. in Computer Science, MICA Institute}{2019 -- 2021}
+\resumeSubheading{Hue University of Sciences}{Hue, Vietnam}{B.S. in Information Technology}{2014 -- 2018}
+\resumeSubHeadingListEnd
+\vspace{-2mm}
+
+% ===================== ACADEMIC APPOINTMENTS =====================
+\section{\textbf{Academic Appointments}}
+\resumeSubHeadingListStart
+\resumeProject{National Economics University}{Lecturer, Faculty of Data Science and Artificial Intelligence, College of Technology}{04/2025 -- Present}{}
+\resumeItemListStart
+  \item Teaching and research in machine learning, data science, and AI applications in economics, business, and healthcare; member of the Business AI Lab.
+\resumeItemListEnd
+\resumeProject{Chonnam National University}{Researcher, Pattern Recognition Lab --- time-series analysis for clinical prediction}{03/2021 -- 08/2022}{}
+\resumeItemListStart
+  \item Clinical data modelling with Chonnam National University Hospital: early prediction of in-hospital deterioration, Temporal Variational Autoencoder, real-time ICU alarm reduction, and explainable AI.
+\resumeItemListEnd
+\resumeProject{Hanoi University of Science and Technology}{Graduate Researcher, MICA Institute --- computer vision}{09/2019 -- 08/2021}{}
+\resumeItemListStart
+  \item Adaptive late fusion of handcrafted and deep-learned features for multi-shot person re-identification.
+\resumeItemListEnd
+\resumeSubHeadingListEnd
+\vspace{-1mm}
+\small{\textbf{Research affiliations:} \href{https://bailab.vn/}{Business AI Lab}, \href{https://prlabjnu.github.io/}{Pattern Recognition Lab}, \href{https://neu-bio-research-team.github.io/NEU-BRT-SRT/}{Bio Research Team}, \href{https://cpr.ai.vn/}{Causal Perception and Reasoning}.}
+\vspace{-2mm}
+
+% ===================== GRANTS =====================
+\section{\textbf{Research Grants and Funded Projects}}
+\small{
+\begin{itemize}[leftmargin=*,labelsep=1mm,itemsep=0.5mm,topsep=1mm]
+\item \textbf{VietResp: Multimodal AI Integrating Medical Knowledge for Early Diagnosis of Respiratory Diseases via Body Sounds for the Vietnamese Population} --- National Foundation for Science and Technology Development (NAFOSTED), Ministry of Science and Technology of Vietnam, \textbf{Principal Investigator (PI)}, starting 2027. Host: National Economics University.
+\item \textbf{Developing an Intelligent Intrusion Detection System (IDS) Based on Large Language Models (LLMs) and Multi-Agent AI Framework} --- NAFOSTED, Ministry of Science and Technology of Vietnam, \textbf{Key Member}, 2025--Present. Host: National Economics University.
+\item \textbf{ViRR --- Trustworthy Federated AI for Real-Time Early Warning of Clinical Deterioration} --- Vingroup Innovation Foundation (VinIF), \textbf{Key Member}, starting 2027. Host: National Economics University.
+\item \textbf{Development of a Digital Twin Platform for Cancer Precision Medicine} --- Ministry of Science and ICT (MSIT) via National Research Foundation of Korea (NRF), \textbf{Project Member}, 2022. Grant No. 2019M3E5D1A02067961; Host: Chonnam National University; Output: Patent [P.1].
+\item \textbf{AI Innovation Hub Research and Development} --- MSIT via Institute of Information \& Communications Technology Planning \& Evaluation (IITP), \textbf{Project Member}, 2022. Grant No. 2021-0-02068-002; consortium led by Korea University Industry-Academic Cooperation Foundation; Output: Patent [P.1].
+\end{itemize}
+}
+\vspace{-2mm}
+
+% ===================== PUBLICATIONS =====================
+\section{\textbf{Publications}}
+\vspace{-1mm}
+\small{\textbf{Peer-Reviewed Journal Articles}}
+\small{
+\begin{enumerate}[leftmargin=*, labelsep=0.5em, align=left, itemsep=0.35mm, topsep=1mm]
+\item[\textbf{[J.1]}] \me, Soo-Hyung Kim, Bo-Gun Kho, Van-Thien Luong, Hong-Hai Nguyen, Van-Thong Huynh (2026). \href{https://doi.org/10.1007/s10916-026-02498-8}{AI-Driven Early Warning Systems in Emergency Care: Implementing a Multi-Gradient Network for Real-Time Clinical Deterioration Prediction}. \textit{Journal of Medical Systems}. DOI: 10.1007/s10916-026-02498-8. [SCIE, Q1]
+\item[\textbf{[J.2]}] Duc-Anh Nguyen, Kim-Ngan Thi Nguyen, \me, Vu-Duc Ngo, Huan Vu, Tien-Cuong Nguyen, Mai Xuan Trang, Thien Van Luong (2026). \href{https://doi.org/10.1007/s10586-026-06747-w}{MaRENet: Masked Attention and Recurrent Encoding for Transaction-Level Credit Card Fraud Detection}. \textit{Cluster Computing}. DOI: 10.1007/s10586-026-06747-w. [SCIE, Q1]
+\item[\textbf{[J.3]}] Thanh-Cong Do, Hyung-Jeong Yang, Myungeun Lee, Jinwon Heo, Hyung-Chae Yang, Jaehun Choi, Duy-Phuong Dao, \me{} (2026). \href{https://doi.org/10.3390/healthcare14223869}{Multi-Type Clinical Interaction Modeling for Identifying Factors Associated with Cardiovascular Disease in Obstructive Sleep Apnea via an Interpretable Heterogeneous Graph Transformer}. \textit{Healthcare}, 14(22), 3869. DOI: 10.3390/healthcare14223869. [SCIE, Q1]
+\item[\textbf{[J.4]}] Battulga Ulziisaikhan, \me, Soo-Hyung Kim (2026). \href{https://doi.org/10.1016/j.bspc.2026.109860}{Band2CleanFormer: Integrating Band-Specific Processing and Inter-Band Attention for Robust EEG Denoising}. \textit{Biomedical Signal Processing and Control}, 119, 109860. DOI: 10.1016/j.bspc.2026.109860. [SCIE, Q2]
+\item[\textbf{[J.5]}] \me, Soo-Hyung Kim, Bo-Gun Kho, Nhu-Tai Do, Ngumimi-Karen Iyortsuun, Hyung-Jeong Yang (2025). \href{https://doi.org/10.1016/j.bspc.2024.106975}{Temporal Variational Autoencoder Model for In-hospital Clinical Emergency Prediction}. \textit{Biomedical Signal Processing and Control}, 100(C), 106975. DOI: 10.1016/j.bspc.2024.106975. [SCIE, Q2]
+\item[\textbf{[J.6]}] Minh-Duc Nguyen, Hyung-Jeong Yang, Duy-Phuong Dao, Soo-Hyung Kim, Seung-Won Kim, Ji-Eun Shin, Ngoc Anh Thi Nguyen, \me, et al. (2025). \href{https://doi.org/10.7717/peerj-cs.3158}{Dual-Stream Transformer Approach for Pain Assessment Using Visual-Physiological Data Modeling}. \textit{PeerJ Computer Science}, 11, e3158. DOI: 10.7717/peerj-cs.3158. [SCIE, Q2]
+\item[\textbf{[J.7]}] \me, Hyung-Jeong Yang, Bo-Gun Kho, Sae-Ryung Kang, Soo-Hyung Kim (2024). \href{https://doi.org/10.1109/ACCESS.2024.3447759}{Explainable Deep Contrastive Federated Learning System for Early Prediction of Clinical Status in Intensive Care Unit}. \textit{IEEE Access}, 12, 117176--117202. DOI: 10.1109/ACCESS.2024.3447759. [SCIE, Q2]
+\item[\textbf{[J.8]}] \me, Soo-Hyung Kim, Bo-Gun Kho, Hyung-Jeong Yang (2024). \href{https://doi.org/10.1109/MIS.2024.3408290}{Multi-Gradient Siamese Temporal Model for the Prediction of Clinical Events in Rapid Response Systems}. \textit{IEEE Intelligent Systems}, 39(6), 58--69. DOI: 10.1109/MIS.2024.3408290. [SCIE, Q1]
+\item[\textbf{[J.9]}] \me, Soo-Hyung Kim, Nhu-Tai Do, Thai-Thi Ngoc Hong, Hyung Jeong Yang, Guee Sang Lee (2022). \href{https://doi.org/10.30693/SMJ.2022.11.2.39}{A TabNet-Based System for Water Quality Prediction in Aquaculture}. \textit{Smart Media Journal}, 11(2), 39--52. DOI: 10.30693/SMJ.2022.11.2.39.
+\end{enumerate}
+}
+\vspace{-1mm}
+\small{\textbf{Peer-Reviewed Conference Papers}}
+\small{
+\begin{enumerate}[leftmargin=*, labelsep=0.5em, align=left, itemsep=0.35mm, topsep=1mm]
+\item[\textbf{[C.1]}] \me, Hong-Hai Nguyen, Ngoc Tu Vu, Tuan Anh Tran, Soo-Hyung Kim, Bo-Gun Kho, Van-Thong Huynh (2026). \href{https://doi.org/10.1007/978-981-95-4963-4_10}{MediFusion-Flex: An Adaptive Multimodal Deep Learning Framework for Clinical Deterioration Prediction in Emergency Medicine}. In \textit{Multi-disciplinary Trends in Artificial Intelligence (MIWAI 2025)}, LNCS 16355, pp. 115--126, Springer. DOI: 10.1007/978-981-95-4963-4\_10.
+\item[\textbf{[C.2]}] Hong Hai Nguyen, Thuy Thi Pham, \me, Van Thong Huynh (2026). \href{https://doi.org/10.1109/ACIIW71585.2026.11712100}{Pain Presence, Not Location: A Causal and Information-Theoretic Analysis of Pain Assessment from Peripheral Physiology}. In \textit{Int. Conf. on Affective Computing and Intelligent Interaction Workshops and Demos (ACIIW)}, pp. 1--7. DOI: 10.1109/ACIIW71585.2026.11712100.
+\item[\textbf{[C.3]}] Quang Minh Nguyen, Thuy Quynh Nguyen, Duc Minh Le, Ho Nhat Minh Nguyen, Thanh Long Dai Doan, \me{} (2026). \href{https://doi.org/10.1109/MAPR72750.2026.11685822}{SMILESGNN: Interpretable Clinical Toxicity Prediction via SMILES-Graph Cross-Attention Fusion}. In \textit{Int. Conf. on Multimedia Analysis and Pattern Recognition (MAPR)}, pp. 466--471. DOI: 10.1109/MAPR72750.2026.11685822.
+\item[\textbf{[C.4]}] Battulga Ulziisaikhan, \me, Soo-Hyung Kim (2024). \href{https://www.manuscriptlink.com/society/kips/conference/ack2024/programBook/presentation/pdf/oral/KIPS_C2024B0140}{A Hybrid CNN-LSTM Approach for Effective Denoising of EEG Signals Contaminated by EOG Artifacts}. In \textit{Annual Conference of Korea Information Processing Society (ACK 2024)}, 31(2), pp. 573--576.
+\item[\textbf{[C.5]}] Ngoc Tu Vu, Van-Thong Huynh, \me, Soo-Hyung Kim (2023). \href{https://ieeexplore.ieee.org/document/10208411}{Ensemble Spatial and Temporal Vision Transformer for Action Units Detection}. In \textit{IEEE/CVF Conf. on Computer Vision and Pattern Recognition Workshops (CVPRW)}, pp. 5770--5776.
+\item[\textbf{[C.6]}] \me, Bo-Gun Kho, Hyung-Jeong Yang, Soo-Hyung Kim (2022). Deep Learning-Based Model for Rapid Prediction of In-Hospital Clinical Deterioration. In \textit{10th Int. Conf. on Big Data Applications and Services (BIGDAS 2022)}, pp. 81--88, Jeju, Korea.
+\item[\textbf{[C.7]}] Eun-Bin Choi, Hong-Hai Nguyen, \me, Soo-Hyung Kim (2022). \href{https://manuscriptlink-society-file.s3-ap-northeast-1.amazonaws.com/kism/conference/sma2022fall/abs/0023F.pdf}{Stress Analysis Based on Feature-Level Late Fusion}. In \textit{Int. Conf. on Smart Media and Applications (SMA 2022)}, pp. 110--114.
+\item[\textbf{[C.8]}] \me, Thanh-Hung Vo, Bo-Gun Kho, Guee-Sang Lee, Hyung-Jeong Yang, Soo-Hyung Kim (2021). \href{https://koreascience.or.kr/article/CFKO202133648994961.page}{Deep Interpretable Learning for a Rapid Response System}. In \textit{Korea Information Processing Society Conference (KIPS)}, pp. 805--807, Yeosu, Korea.
+\item[\textbf{[C.9]}] Thuy-Binh Nguyen, \me, Hong-Quan Nguyen, Thi-Lan Le, Thi Thanh Thuy Pham (2020). \href{https://ieeexplore.ieee.org/document/9237782}{How Feature Fusion Can Help to Improve Multi-Shot Person Re-Identification Performance?} In \textit{Int. Conf. on Multimedia Analysis and Pattern Recognition (MAPR)}, pp. 1--6, Hanoi, Vietnam.
+\end{enumerate}
+}
+\vspace{-1mm}
+\small{\textbf{Patent}}
+\small{
+\begin{enumerate}[leftmargin=*, labelsep=0.5em, align=left, itemsep=0.35mm, topsep=1mm]
+\item[\textbf{[P.1]}] Soo-Hyung Kim, \me, Bo-Gun Kho, Guee-Sang Lee, Hyeong-Jeong Yang (2026). \href{https://patents.google.com/patent/KR20240104996A/en}{Hospital Emergency Patient Rapid Response System and Method by Monitoring Vital Signs}. Korean Patent KR102908194B1 (granted 5 Jan 2026; Application No. 10-2022-0187771, 28 Dec 2022). Supported by MSIT/NRF Korea (No. 2019M3E5D1A02067961) and MSIT/IITP (No. 2021-0-02068-002).
+\end{enumerate}
+}
+\vspace{-3mm}
+
+% ===================== TEACHING =====================
+\section{\textbf{Teaching}}
+\small{Lecturer, National Economics University --- undergraduate courses (online course pages linked): \href{https://nghianguyen7171.github.io/Intro_to_AI/\#home}{Introduction to Artificial Intelligence}; \href{https://nghianguyen7171.github.io/DS_for_Bussiness/\#home}{Basic Data Science in Economics and Business}; \href{https://nghianguyen7171.github.io/excel_course/}{Data Analysis with Excel}; \href{https://nghianguyen7171.github.io/ts_course/}{Time Series Analysis and Forecasting}; \href{https://nghianguyen7171.github.io/Data_mining/}{Data Mining}.}
+\vspace{-1mm}
+
+% ===================== ACADEMIC SERVICE =====================
+\section{\textbf{Academic Service}}
+\small{\textbf{Peer Reviewer} (2022 -- Present): Scientific Reports; Journal of Medical Systems; BMC Medicine; BMC Medical Informatics and Decision Making; Journal of Healthcare Informatics Research; International Journal of Emergency Medicine.}
+\vspace{-1mm}
+
+% ===================== HONORS =====================
+\section{\textbf{Honors and Awards}}
+\small{
+\begin{itemize}[leftmargin=*,labelsep=1mm,itemsep=0.4mm,topsep=1mm]
+\item \textbf{Gold Prize}, Aquaculture Artificial Intelligence Model Contest, Ministry of Science and ICT \& National Information Society Agency, Korea (2021).
+\item \textbf{Silver Prize}, 3rd Korean Emotion Recognition Challenge, Kaggle / Chonnam National University (2021).
+\item \textbf{Bronze Prize}, Equity in Post-HCT Survival Predictions, Kaggle / CIBMTR (2025).
+\end{itemize}
+}
+\vspace{-1mm}
+
+% ===================== EXPERTISE / REFERENCES =====================
+\section{\textbf{Technical Expertise and References}}
+\small{
+\textbf{Expertise:} Python (PyTorch, Keras), R, MATLAB; clinical time-series modelling, federated and explainable AI, multimodal deep learning, LLM frameworks; SQL.\\[0.6mm]
+\textbf{Reference --- Prof.\ Dr.\ Soo-Hyung Kim:} Professor; Director, Pattern Recognition Lab, Department of Artificial Intelligence Convergence, Chonnam National University, Gwangju, South Korea. Email: \href{mailto:shkim@jnu.ac.kr}{shkim@jnu.ac.kr}; Tel: +82-62-530-3430; Profile: \href{https://sciprofiles.com/profile/1204292}{sciprofiles.com/profile/1204292}. \textit{Ph.D.\ advisor.}
+}
+
+\end{document}

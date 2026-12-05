@@ -117,13 +117,21 @@ Removed non-build leftovers: `archive/`, `CV_Nghia_ACD/` (LaTeX source; site use
 - `a2e98ba` — Rebuild personal site with Astro, replacing al-folio/Jekyll
 
 ## Status
-**Last Updated**: December 5, 2026, 18:30 (UTC+7)  
+**Last Updated**: December 5, 2026, 19:04 (UTC+7)  
 **AI Readiness**: 100%  
-**Status**: About justified/pretty text; Research Interests two-column tag+body alignment. Publications tagged. CV placeholders still local.
+**Status**: CV complete for current session — grants filled + Reference Prof. Soo-Hyung Kim (Ph.D. advisor, shkim@jnu.ac.kr, SciProfiles). 2 pp., build passes. Ready to commit/push when user asks.
 
-**Next session**: Fill NAFOSTED/VinIF grant details in CV then push; verify journal IF–Q values if needed; update ResearchGate URL if needed; add papers via `publications.ts`.
+**Next session**: Commit/push CV + site changes if requested; verify journal IF–Q values if needed; update ResearchGate URL if needed; add papers via `publications.ts`.
 
 ## Change Log
+### 2026-12-05 — Add CV reference: Prof. Dr. Soo-Hyung Kim
+- SciProfiles page blocked (429/403); verified from official JNU faculty pages: Professor, Pattern Recognition Lab, Dept. of AI Convergence, Chonnam National University; email shkim@jnu.ac.kr; tel +82-62-530-3430
+- CV References: Prof. Dr. Soo-Hyung Kim as Ph.D. advisor + SciProfiles link https://sciprofiles.com/profile/1204292; kept 2 pp.; replaced `public/cv/CV_Nghia_2026.pdf`
+
+### 2026-12-05 — Fill NAFOSTED / VinIF / VietResp grants in CV
+- Replaced placeholders in `cv/CV_Nghia_2026.tex` with: (1) VietResp — NAFOSTED/MOST, **PI**, starting 2027, host NEU; (2) IDS LLMs Multi-Agent — NAFOSTED/MOST, **Key Member**, 2025–Present, host NEU; (3) ViRR Federated AI early warning — VinIF, **Key Member**, starting 2027, host NEU; kept 2 Korean grants as Project Member 2022
+- No grant numbers (per user); compacted Honors/Expertise spacing to keep CV at 2 pages; replaced `public/cv/CV_Nghia_2026.pdf`; `npm run build` passes
+
 ### 2026-12-05 — Align About and Research Interests layout
 - About paragraphs: justify + pretty wrapping; consistent spacing
 - Research Interests: fixed-width tag column beside title/description; stacks cleanly on mobile
