@@ -85,7 +85,7 @@ export const site = {
     {
       name: 'Pattern Recognition Lab',
       url: 'https://prlabjnu.github.io/',
-      logo: '/images/labs/pr-mark.svg',
+      logo: '/images/labs/pr-mark.png',
     },
     {
       name: 'Bio Research Team',

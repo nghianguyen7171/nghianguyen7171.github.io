@@ -117,9 +117,9 @@ Removed non-build leftovers: `archive/`, `CV_Nghia_ACD/` (LaTeX source; site use
 - `a2e98ba` — Rebuild personal site with Astro, replacing al-folio/Jekyll
 
 ## Status
-**Last Updated**: December 7, 2026, 00:51 (UTC+7)  
+**Last Updated**: December 7, 2026, 00:54 (UTC+7)  
 **AI Readiness**: 100%  
-**Status**: Labs section redesigned as 2×2 logo grid (mark + linked name). Assets in `public/images/labs/`. Auto commit+push still on. Untracked local: `FDA_beamer_template/`, `Template_FDA_new.zip`, `about_img/`.
+**Status**: Labs 2×2 grid live; PR mark fixed to readable side-by-side “PR” (PNG). Auto commit+push on. Untracked local: `FDA_beamer_template/`, `Template_FDA_new.zip`, `about_img/`.
 
 **Next session**: Use FDA Beamer style notes when drafting new lecture decks; decide whether to commit Beamer template assets; verify journal IF–Q if needed.
 
@@ -130,6 +130,9 @@ Removed non-build leftovers: `archive/`, `CV_Nghia_ACD/` (LaTeX source; site use
 - Reference decks: FOL + Intro ML/DL (Beamer); `0.Intro.pdf` is older PowerPoint
 
 ## Change Log
+### 2026-12-07 — Fix PR Lab mark readability
+- Previous shared-stem monogram read as a single “R”; replaced with clear navy side-by-side “PR” (Arial Black → `pr-mark.png`); site uses PNG
+
 ### 2026-12-07 — Redesign Labs as logo grid
 - About Labs: 2×2 grid; logo stage + small linked name under each mark
 - Assets: `public/images/labs/bailab-mark.png`, `pr-mark.svg` (+png), `brt.jpg`, `cpr-mark.png`; `site.labs[].logo`
