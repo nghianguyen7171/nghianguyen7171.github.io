@@ -117,9 +117,9 @@ Removed non-build leftovers: `archive/`, `CV_Nghia_ACD/` (LaTeX source; site use
 - `a2e98ba` — Rebuild personal site with Astro, replacing al-folio/Jekyll
 
 ## Status
-**Last Updated**: December 7, 2026, 01:00 (UTC+7)  
+**Last Updated**: December 7, 2026, 01:05 (UTC+7)  
 **AI Readiness**: 100%  
-**Status**: Lectures page lightly polished (full-row link, ↗, tools meta). Labs grid + PR mark already live. Auto commit+push on. Untracked local: `FDA_beamer_template/`, `Template_FDA_new.zip`, `about_img/`.
+**Status**: `/cv/` synced with Professor CV (grants, granted patent, venues); About has Selected funding + hero `Lecturer · Ph.D. · Business AI Lab`. Auto commit+push on. Untracked: `FDA_beamer_template/`, `Template_FDA_new.zip`, `about_img/`.
 
 **Next session**: Use FDA Beamer style notes when drafting new lecture decks; decide whether to commit Beamer template assets; verify journal IF–Q if needed.
 
@@ -130,6 +130,9 @@ Removed non-build leftovers: `archive/`, `CV_Nghia_ACD/` (LaTeX source; site use
 - Reference decks: FOL + Intro ML/DL (Beamer); `0.Intro.pdf` is older PowerPoint
 
 ## Change Log
+### 2026-12-07 — Sync /cv/ and About with updated academic CV
+- `site.grants` + `site.cvHighlights` + `site.degree`; `/cv/`: Selected grants (all 5), patent KR102908194B1 granted, updated venues; About: Selected funding (featured 3) + hero `Lecturer · Ph.D. · Business AI Lab`
+
 ### 2026-12-07 — Light polish on Lectures page
 - Full-row clickable course links with external ↗ cue; hover wash with accent-soft
 - Optional `tools` meta under each description (`lectures.ts`); kept vertical list (no cards/grid)

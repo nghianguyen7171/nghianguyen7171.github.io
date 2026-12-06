@@ -8,7 +8,7 @@ import { site } from '../data/site';
   <section class="hero">
     <div>
       <h1>{site.name}</h1>
-      <p class="meta-line">{site.title} · {site.lab}</p>
+      <p class="meta-line">{site.title} · {site.degree} · {site.lab}</p>
       <p class="meta-line">{site.affiliation}</p>
       <p class="meta-line">{site.address}</p>
       <p class="meta-line">
@@ -60,6 +60,19 @@ import { site } from '../data/site';
           </a>
         </li>
       ))
+    }
+  </ul>
+
+  <h2>Selected funding</h2>
+  <ul class="list-plain">
+    {
+      site.grants
+        .filter((g) => g.featured)
+        .map((g) => (
+          <li>
+            <strong>{g.shortName}</strong> — {g.funder}; {g.role}; {g.period}
+          </li>
+        ))
     }
   </ul>
 

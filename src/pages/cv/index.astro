@@ -6,18 +6,30 @@ import { site } from '../../data/site';
 <BaseLayout title="CV" description="Curriculum vitae of Trong-Nghia Nguyen.">
   <h1>Curriculum Vitae</h1>
   <p class="lead">
-    A concise overview of academic and professional experience. Download the full PDF for complete details.
+    A concise overview aligned with the full academic CV. Download the PDF for complete publication and grant details.
   </p>
 
   <div class="cv-panel">
     <p>
-      <strong>Current position:</strong> {site.title}, {site.affiliation}; member of {site.lab}.
+      <strong>Current position:</strong> {site.title}, {site.degree}; {site.affiliation}; member of {site.lab}.
     </p>
     <p>
-      Research in medical AI, time-series analysis, biomedical signal processing, and multimodal deep learning for clinical decision support.
+      Research in medical AI, clinical early-warning systems, time-series and biomedical signal processing, multimodal and federated learning, with funded work as PI and key member on NAFOSTED and VinIF projects.
     </p>
     <a class="btn" href={site.cvPdf} target="_blank" rel="noopener noreferrer">Download CV (PDF)</a>
   </div>
+
+  <h2>Selected grants</h2>
+  <ul class="list-plain">
+    {
+      site.grants.map((g) => (
+        <li>
+          <strong>{g.shortName}</strong> — {g.funder}; <em>{g.role}</em>; {g.period}; Host: {g.host}
+          {g.note ? `. ${g.note}` : ''}.
+        </li>
+      ))
+    }
+  </ul>
 
   <h2>Education</h2>
   <ul class="list-plain">
@@ -32,13 +44,7 @@ import { site } from '../../data/site';
 
   <h2>Selected highlights</h2>
   <ul class="list-plain">
-    <li>Publications in IEEE Intelligent Systems, IEEE Access, Biomedical Signal Processing and Control, PeerJ Computer Science, and MIWAI/Springer LNCS.</li>
-    <li>Korean patent application on hospital rapid response via vital-sign monitoring (KR20240104996A).</li>
-    <li>Peer reviewer for Scientific Reports, Journal of Medical Systems, BMC Medicine, and related venues.</li>
-    {
-      site.awards.map((item) => (
-        <li>{item}</li>
-      ))
-    }
+    {site.cvHighlights.map((item) => <li>{item}</li>)}
+    {site.awards.map((item) => <li>{item}</li>)}
   </ul>
 </BaseLayout>
