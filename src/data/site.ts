@@ -79,7 +79,7 @@ export const site = {
   labs: [
     {
       name: 'Business AI Lab',
-      url: 'https://bailab.vn/',
+      url: 'https://fda.neu.edu.vn/bailab/',
     },
     {
       name: 'Pattern Recognition Lab',

@@ -64,7 +64,7 @@ Ignored locally (not in git): `node_modules/`, `dist/`, `.astro/`
 ### Labs (About → Labs section)
 | Name | URL |
 |------|-----|
-| Business AI Lab | https://bailab.vn/ |
+| Business AI Lab | https://fda.neu.edu.vn/bailab/ |
 | Pattern Recognition Lab | https://prlabjnu.github.io/ |
 | Bio Research Team | https://neu-bio-research-team.github.io/NEU-BRT-SRT/ |
 | Causal Perception and Reasoning | https://cpr.ai.vn/ |
@@ -117,13 +117,58 @@ Removed non-build leftovers: `archive/`, `CV_Nghia_ACD/` (LaTeX source; site use
 - `a2e98ba` — Rebuild personal site with Astro, replacing al-folio/Jekyll
 
 ## Status
-**Last Updated**: December 5, 2026, 20:21 (UTC+7)  
+**Last Updated**: December 7, 2026, 00:34 (UTC+7)  
 **AI Readiness**: 100%  
-**Status**: VietResp grant title corrected on CV; committed/pushed. Live PDF: `/cv/CV_Nghia_2026.pdf`.
+**Status**: Business AI Lab URL → https://fda.neu.edu.vn/bailab/ committed/pushed. Standing user preference: after site/CV edits, auto commit + push (do not wait to ask). Untracked local: `FDA_beamer_template/`, `Template_FDA_new.zip`, `about_img/`.
 
-**Next session**: Verify GitHub Pages deploy of new CV; verify journal IF–Q values if needed; update ResearchGate URL if needed; add papers via `publications.ts`.
+**Next session**: Use FDA Beamer style notes when drafting new lecture decks; decide whether to commit Beamer template assets; verify journal IF–Q if needed.
+
+## FDA Beamer slide style (for AI continuity)
+- Path: `FDA_beamer_template/` — `beamerthemeFDA.sty`, demo `main.tex`, skeleton `blank_deck.tex`
+- 16:9, navy/red/white; title page with NEU/FDA/NCT/BAILab logos; Content auto before each `\section`
+- Deck pattern: concept → small world / table → worked example (overlays) → exercises → summary → thank you
+- Reference decks: FOL + Intro ML/DL (Beamer); `0.Intro.pdf` is older PowerPoint
 
 ## Change Log
+### 2026-12-07 — Fix Business AI Lab URL (commit + push)
+- Replaced broken https://bailab.vn/ with https://fda.neu.edu.vn/bailab/ in `src/data/site.ts` (About Labs) and `cv/CV_Nghia_2026.tex` research affiliations; rebuilt `public/cv/CV_Nghia_2026.pdf`
+- User standing rule from this turn: after edits, auto commit and push without asking
+
+### 2026-12-06 — Package Template_FDA_new.zip
+- README bumped to Template_FDA_new / v1.2 (About + Overleaf/local usage)
+- Zip at repo root `Template_FDA_new.zip` (~1.1 MB): theme, logos, 10 about images, main/blank decks, latexmkrc, local-install; no aux/pdf
+- Verified: unzip to another folder and latexmk compile of main.tex → 15 pages, clean
+
+### 2026-12-06 — About slide: remaining review suggestions
+- Bio: fontawesome5 icons (degree, email, office, website, course), even spacing (gap 5.2 mm, 3.6 mm with course line)
+- Larger text: topic titles 7 pt, tags 6.3 pt, Bio 7.6 pt; rows re-spaced (`\fda@imgdy`)
+- Config macros: `\fdaaboutname/degree/university/email/office/website` (defaults = Nghia); website shown without protocol via xstring
+- `\fdaaboutslide[<course URL>]` adds "Course site" line; `main.tex` demo uses Intro_to_AI URL; README updated
+- Research topics/images still fixed in theme (swap `fdaabout-*.jpg` to change images)
+
+### 2026-12-06 — About: Apps row uses the standard card
+- `\fda@topiccard` takes optional title width; Apps = `\fda@topiccard[94mm]` (one-line title, images below); `\fda@topiccardside` removed
+- Reviewed slide for multi-course reuse; user chose only this fix (declined Bio icons, larger fonts, config macros, course-site arg)
+
+### 2026-12-06 — About Bio: email + office
+- Bio adds `nghiant@neu.edu.vn` (mailto) and “A1 Building – Room 1613 / National Economics University” above the website link
+
+### 2026-12-06 — About slide v2 (no photo, 2 images per topic)
+- Bio is text-only narrow column (name, PhD in Engineering @ CNU, website)
+- Research Interests: 2x2 card grid + wide Apps row (`\fda@topiccardside`, images left, tag/title right); each topic has 2 images
+- Images now `fdaabout-<tag>{1,2}.jpg`: health2+heath1, bio2+bio1(crop), time1+time2(crop), vision2+vision3(crop), apps1+apps2; `fdaabout-photo.jpg` removed
+
+### 2026-12-05 — FDA Beamer About slide
+- New macro `\fdaaboutslide` in `FDA_beamer_template/beamerthemeFDA.sty`: left Bio (photo, name, PhD in Engineering @ CNU, website link), right 5 Research Interest cards (3+2) with website tag colours
+- Images: `fdaabout-{health,bio,time,vision,apps}.jpg` (16:9, from `about_img/` health2, bio2, time1, vision2, apps1) + `fdaabout-photo.jpg` (from `public/images/NghiaNguyen.jpg`); crop script was one-off in /tmp
+- Slide inserted after `\fdatitlepage` in `main.tex` and `blank_deck.tex`; install scripts + README copy/document `fdaabout-*.jpg`
+- `about_img/` (source images) left untracked in repo root
+
+### 2026-12-05 — Review FDA Beamer template + sample lecture slides
+- Inspected `FDA_beamer_template/` (`main.tex`, `beamerthemeFDA.sty`, `blank_deck.tex`, README)
+- Compared with live decks: `0.Intro.pdf` (PPT), `7.FirstOrderLogic.pdf`, `8.Intro_ML_DL.pdf` (Beamer FDA)
+- Documented visual language + content pedagogy patterns for future slide work (no code changes)
+
 ### 2026-12-05 — Correct VietResp grant title on CV
 - Exact title: *Multimodal Medical Knowledge-enhanced AI for Early Respiratory Disease Diagnosis from Vietnamese Body Sounds*
 - Updated `cv/CV_Nghia_2026.tex`, rebuilt 2-page PDF, replaced `public/cv/CV_Nghia_2026.pdf`
