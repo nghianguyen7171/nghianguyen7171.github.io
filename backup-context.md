@@ -117,9 +117,9 @@ Removed non-build leftovers: `archive/`, `CV_Nghia_ACD/` (LaTeX source; site use
 - `a2e98ba` — Rebuild personal site with Astro, replacing al-folio/Jekyll
 
 ## Status
-**Last Updated**: December 7, 2026, 00:34 (UTC+7)  
+**Last Updated**: December 7, 2026, 00:51 (UTC+7)  
 **AI Readiness**: 100%  
-**Status**: Business AI Lab URL → https://fda.neu.edu.vn/bailab/ committed/pushed. Standing user preference: after site/CV edits, auto commit + push (do not wait to ask). Untracked local: `FDA_beamer_template/`, `Template_FDA_new.zip`, `about_img/`.
+**Status**: Labs section redesigned as 2×2 logo grid (mark + linked name). Assets in `public/images/labs/`. Auto commit+push still on. Untracked local: `FDA_beamer_template/`, `Template_FDA_new.zip`, `about_img/`.
 
 **Next session**: Use FDA Beamer style notes when drafting new lecture decks; decide whether to commit Beamer template assets; verify journal IF–Q if needed.
 
@@ -130,6 +130,11 @@ Removed non-build leftovers: `archive/`, `CV_Nghia_ACD/` (LaTeX source; site use
 - Reference decks: FOL + Intro ML/DL (Beamer); `0.Intro.pdf` is older PowerPoint
 
 ## Change Log
+### 2026-12-07 — Redesign Labs as logo grid
+- About Labs: 2×2 grid; logo stage + small linked name under each mark
+- Assets: `public/images/labs/bailab-mark.png`, `pr-mark.svg` (+png), `brt.jpg`, `cpr-mark.png`; `site.labs[].logo`
+- PR Lab: new navy shared-stem “PR” monogram (CPR-adjacent); BAILab icon cropped from slide template; CPR black bg removed for cream site
+
 ### 2026-12-07 — Fix Business AI Lab URL (commit + push)
 - Replaced broken https://bailab.vn/ with https://fda.neu.edu.vn/bailab/ in `src/data/site.ts` (About Labs) and `cv/CV_Nghia_2026.tex` research affiliations; rebuilt `public/cv/CV_Nghia_2026.pdf`
 - User standing rule from this turn: after edits, auto commit and push without asking

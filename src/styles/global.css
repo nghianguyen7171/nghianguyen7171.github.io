@@ -433,29 +433,74 @@ p {
   font-weight: 700;
 }
 
-.lab-list {
+.lab-grid {
   list-style: none;
+  margin: 0.35rem 0 0;
+  padding: 0;
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 1.35rem 1.1rem;
+}
+
+.lab-card {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  text-align: center;
+  gap: 0.55rem;
   margin: 0;
   padding: 0;
 }
 
-.lab-item {
-  padding: 0.65rem 0;
-  border-bottom: 1px solid var(--rule);
+.lab-logo-stage {
+  width: 5.75rem;
+  height: 5.75rem;
+  display: grid;
+  place-items: center;
+  background: var(--bg-elevated);
+  border: 1px solid color-mix(in srgb, var(--rule) 85%, transparent);
+  border-radius: 0.5rem;
+  padding: 0.55rem;
 }
 
-.lab-item:first-child {
-  border-top: 1px solid var(--rule);
+.lab-logo {
+  width: 100%;
+  height: 100%;
+  object-fit: contain;
 }
 
-.lab-item a {
+.lab-name {
+  font-size: 0.92rem;
   font-weight: 600;
-  text-decoration: none;
+  line-height: 1.3;
   color: var(--ink);
+  text-decoration: none;
+  max-width: 12.5rem;
 }
 
-.lab-item a:hover {
+.lab-name:hover {
   color: var(--accent);
+}
+
+.lab-card:hover .lab-logo {
+  opacity: 0.88;
+}
+
+@media (max-width: 520px) {
+  .lab-grid {
+    grid-template-columns: 1fr 1fr;
+    gap: 1.1rem 0.75rem;
+  }
+
+  .lab-logo-stage {
+    width: 4.85rem;
+    height: 4.85rem;
+  }
+
+  .lab-name {
+    font-size: 0.84rem;
+    max-width: 9.5rem;
+  }
 }
 
 .course-list {

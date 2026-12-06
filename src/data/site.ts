@@ -80,18 +80,22 @@ export const site = {
     {
       name: 'Business AI Lab',
       url: 'https://fda.neu.edu.vn/bailab/',
+      logo: '/images/labs/bailab-mark.png',
     },
     {
       name: 'Pattern Recognition Lab',
       url: 'https://prlabjnu.github.io/',
+      logo: '/images/labs/pr-mark.svg',
     },
     {
       name: 'Bio Research Team',
       url: 'https://neu-bio-research-team.github.io/NEU-BRT-SRT/',
+      logo: '/images/labs/brt.jpg',
     },
     {
       name: 'Causal Perception and Reasoning',
       url: 'https://cpr.ai.vn/',
+      logo: '/images/labs/cpr-mark.png',
     },
   ],
 };

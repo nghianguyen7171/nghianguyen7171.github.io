@@ -48,11 +48,14 @@ import { site } from '../data/site';
   </ul>
 
   <h2>Labs</h2>
-  <ul class="lab-list">
+  <ul class="lab-grid">
     {
       site.labs.map((lab) => (
-        <li class="lab-item">
-          <a href={lab.url} target="_blank" rel="noopener noreferrer">
+        <li class="lab-card">
+          <div class="lab-logo-stage" aria-hidden="true">
+            <img class="lab-logo" src={lab.logo} alt="" width="96" height="96" loading="lazy" />
+          </div>
+          <a class="lab-name" href={lab.url} target="_blank" rel="noopener noreferrer">
             {lab.name}
           </a>
         </li>

@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 120 120" role="img" aria-label="Pattern Recognition Lab mark">
+  <!-- Shared-stem PR monogram in navy (#1B4382), CPR-adjacent weight -->
+  <g fill="#1B4382" fill-rule="evenodd">
+    <!-- Stem + P bowl (counter cut with evenodd) -->
+    <path d="M28 18 H50 V18 H78 C96.5 18 109 31 109 48.5 S96.5 79 78 79 H50 V102 H28 Z
+             M50 34 H76 C85.5 34 93 40.5 93 48.5 S85.5 63 76 63 H50 Z"/>
+    <!-- R leg -->
+    <path d="M62 79 H82 L106 102 H84 Z"/>
+  </g>
+</svg>
