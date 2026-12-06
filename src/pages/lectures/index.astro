@@ -6,17 +6,28 @@ import { lectures } from '../../data/lectures';
 <BaseLayout title="Lectures" description="Courses taught by Trong-Nghia Nguyen at National Economics University.">
   <h1>Lectures</h1>
   <p class="lead">
-    Course sites for current teaching. Each link opens the dedicated course website.
+    Course sites for current teaching. Each entry opens the dedicated course website.
   </p>
 
   <ul class="course-list">
     {
       lectures.map((course) => (
         <li class="course-item">
-          <a href={course.url} target="_blank" rel="noopener noreferrer">
-            {course.title}
+          <a
+            class="course-link"
+            href={course.url}
+            target="_blank"
+            rel="noopener noreferrer"
+          >
+            <span class="course-title-row">
+              <span class="course-title">{course.title}</span>
+              <span class="course-ext" aria-hidden="true">↗</span>
+            </span>
+            <span class="course-desc">{course.description}</span>
+            {course.tools?.length ? (
+              <span class="course-tools">{course.tools.join(' · ')}</span>
+            ) : null}
           </a>
-          <p class="course-desc">{course.description}</p>
         </li>
       ))
     }
